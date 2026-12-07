@@ -4,7 +4,7 @@
   "private": true,
   "description": "Web-based recording studio for Opencast",
   "dependencies": {
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "connect-cas-uca": "^1.0.4",
     "express": "^4.22.3",
     "express-session": "^1.19.0",
@@ -12,8 +12,8 @@
     "js2xmlparser": "^5.0.0",
     "jszip": "^3.10.2",
     "ldapts": "^8.2.0",
-    "nodemailer": "^10.3.1",
+    "nodemailer": "^10.6.4",
     "socket.io": "^4.8.4",
-    "ua-parser-js": "^1.0.41"
+    "ua-parser-js": "^1.0.42"
   }
 }
